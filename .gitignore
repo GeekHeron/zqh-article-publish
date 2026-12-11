@@ -1,0 +1,47 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+!.env.production.example
+!.env.development.example
+runtime.env*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.secrets*
+credentials*
+id_rsa*
+*.bak
+*.old
+*.orig
+*.log
+
+# Databases and dumps
+*.sql.gz
+*.dump
+*.sqlite
+*.db
+backup/
+backups/
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+__pycache__/
+.venv/
+venv/
+target/
+coverage/
+.pytest_cache/
+.turbo/
+
+# Internal tooling
+.workbuddy/
+.idea/
+.vscode/
